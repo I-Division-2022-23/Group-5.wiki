@@ -4,7 +4,7 @@
                                       Table 1: Qustions and answers
 |Sl.No|questions|Answers|Objective/Function/Constraint|
 |-----|---------|-------|-----------------------------|
-|1.|Machine should be fixed or portiable?|The machine should be portable|Objective|
+|1.|Machine should be fixed or portable?|The machine should be portable|Objective|
 |2.|What should be the maximum weight of the machine?|Less than 4kg|Constraint|
 |3.|What kind of material machine should detect?|Metallic|Function|
 |4.|What should be the size of the machine?|2X2X2 ft|Constraint|
