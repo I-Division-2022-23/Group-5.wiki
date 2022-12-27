@@ -29,7 +29,7 @@
 ## 1.3 Identifying Client's Objectives
 Step 1: Prepare a list of design objectives
 
-                Table 3: Objective identified
+                Table 3: Identified Objective
 |Sl.No|Objective|
 |-----|---------|
 |01|Machine should be Semi-automatic.|
@@ -45,3 +45,30 @@ Step 1: Prepare a list of design Constraint
 |02|Machine size should be 2*2*2ft|
 |03|Machine can lift till 2kg|
 |04|Machine has three degrees of freedom|
+
+## Problem definition version 1.2:-
+
+
+## Establish functions
+Step 1:Prepare a list of design functions
+
+Table 4: Identified Functions
+|Sl.No|Functions|
+|-----|---------|
+|01|Detect metallic material|
+|02|Display controlled machine|
+|03|Machine should have obstacle detective system|
+|04|Segregation of metallic and non-metallic materials|
+|05|Machine should have work in progress indication|
+
+## Problem definition version 1.3:-
+
+
+
+
+
+
+
+
+
+
