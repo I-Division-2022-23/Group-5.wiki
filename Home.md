@@ -35,19 +35,25 @@ Step 1: Prepare a list of design objectives
 |01|Machine should be Semi-automatic.|
 |02|Machine should be Portable.|
 |03|Machine Should be User-friendly.|
+
+## Probblem definition version 1.1:-
+
+Design a semiautomatic metallic scarp machine, which is portable and user-friendly.
+
 ## Identify constraints
 Step 1: Prepare a list of design Constraint
 
                  Table 4: Identify Constrains
 |Sl.No|Constrains|
 |-----|----------|
-|01|Machines weight should be less than 4kgs|
-|02|Machine size should be 2*2*2ft|
+|01|Machines weight should be less than 4kgs.|
+|02|Machine size should be 2*2*2ft.|
 |03|Machine can lift till 2kg|
 |04|Machine has three degrees of freedom|
 
 ## Problem definition version 1.2:-
 
+Design a semiautomatic metallic scarp machine, which is portable and user-friendly. Machine should weight less than 4kgs, should be of size 2*2*2ft, should be able to lift at least 2kgs and should have three degrees of freedom.
 
 ## Establish functions
 Step 1:Prepare a list of design functions
@@ -55,13 +61,15 @@ Step 1:Prepare a list of design functions
                 Table 4: Identified Functions
 |Sl.No|Functions|
 |-----|---------|
-|01|Detect metallic material|
-|02|Display controlled machine|
-|03|Machine should have obstacle detective system|
-|04|Segregation of metallic and non-metallic materials|
-|05|Machine should have work in progress indication|
+|01|Detect metallic material.|
+|02|Display controlled machine.|
+|03|Machine should have obstacle detective system.|
+|04|Segregation of metallic and non-metallic materials.|
+|05|Machine should have work in progress indication.|
 
 ## Problem definition version 1.3:-
+
+Design a semiautomatic metallic scarp machine, which is portable and user-friendly. Machine should weight less than 4kgs, should be of size 2*2*2ft, should be able to lift at least 2kgs and should have three degrees of freedom. Machine can detect metallic material and is controlled through display. Machine should have obstacle detective system and should also segregate metallic and non-metallic materials and it should also show work in progress indication. 
 
 
 
