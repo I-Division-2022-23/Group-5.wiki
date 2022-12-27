@@ -52,7 +52,7 @@ Step 1: Prepare a list of design Constraint
 ## Establish functions
 Step 1:Prepare a list of design functions
 
-Table 4: Identified Functions
+                Table 4: Identified Functions
 |Sl.No|Functions|
 |-----|---------|
 |01|Detect metallic material|
