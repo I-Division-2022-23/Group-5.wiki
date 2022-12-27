@@ -1,6 +1,5 @@
 # 1. Problem Defination
 ## Need statement
-
 ### 1.1 Question and answers
                                       Table 1: Qustions and answers
 |Sl.No|questions|Answers|Objective/Function/Constraint|
@@ -18,7 +17,7 @@
 |11.|How much weight it can lift|It can lift till 2kg|Constraint|
 |12.|Do you need a user friendly machine?|Yes|Objective|
 
-### 1.2 Basic Survey and Requirements
+## 1.2 Basic Survey and Requirements
                             Table 2: Observation from a literature survey
 |Sl.No|Observation from Surveys|Requirements|
 |-----|------------------------|------------|
@@ -26,7 +25,7 @@
 |2.|No of operations|
 |3.|Cost|Machine should be build in minimum budget|
 |4.|Type of Material to be Crushed|Metallic|
-### Identifying Client's Objectives
+## 1.3 Identifying Client's Objectives
 Step 1: Prepare a list of design objectives
   Table 3: Objective identified
 |Sl.No|Objective|
@@ -34,7 +33,7 @@ Step 1: Prepare a list of design objectives
 |01|Machine should be Semi-automatic.|
 |02|Machine should be Portable.|
 |03|Machine Should be User-friendly.|
-### Identify constraints
+## Identify constraints
 Step 1: Prepare a list of design Constraint
 
                  Table 4: objective identified
