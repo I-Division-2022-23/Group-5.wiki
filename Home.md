@@ -1,1 +1,28 @@
-srushti
+# 1. Problem Defination
+## Need statement
+
+### 1.1 Question and answers
+                                      Table 1: Qustions and answers
+|Sl.No|questions|Answers|Objective/Function/Constraint|
+|-----|---------|-------|-----------------------------|
+|1.|Machine should be fixed or portiable?|The machine should be portable|Objective|
+|2.|What should be the maximum weight of the machine?|Less than 4kg|Constraint|
+|3.|What kind of material machine should detect?|Metallic|Function|
+|4.|What should be the size of the machine?|2X2X2 ft|Constraint|
+|5.|Should you machine be controlled by app or display?|Display|Function|
+|6.|How many degrees of freedom?|Three|Constraint|
+|7.|Do you need obstacle dective system?|Yes|Function|
+|8.|Do you need segregation of metallic and non-metallic materials|Yes|Function|
+|9.|Do you required automatic or semiautomatic machine?|Semiautomatic|Objective|
+|10.|Do you required work in process indication?|Yes|Function|
+|11.|How much weight it can lift|It can lift till 2kg|Constraint|
+|12.|Do you need a user friendly machine?|Yes|Objective|
+
+### 1.2 Basic Survey and Requirements
+                            Table 2: Observation from a literature survey
+|Sl.No|Observation from Surveys|Requirements|
+|-----|------------------------|------------|
+|1.|Weight of the machine|It should be easy to carry and transportable|
+|2.|No of operations|
+|3.|Cost|Machine should be build in minimum budget|
+|4.|Type of Material to be Crushed|Metallic|
