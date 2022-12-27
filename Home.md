@@ -36,4 +36,10 @@ Step 1: Prepare a list of design objectives
 ## Identify constraints
 Step 1: Prepare a list of design Constraint
 
-                 Table 4: objective identified
+                 Table 4: Identify Constrains
+|Sl.No|Constrains|
+|-----|----------|
+|01|Machines weight should be less than 4kgs|
+|02|Machine size should be 2*2*2ft|
+|03|Machine can lift till 2kg|
+|04|Machine has three degrees of freedom|
