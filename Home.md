@@ -28,6 +28,7 @@
 
 ## 1.3 Identifying Client's Objectives
 Step 1: Prepare a list of design objectives
+
                 Table 3: Objective identified
 |Sl.No|Objective|
 |-----|---------|
