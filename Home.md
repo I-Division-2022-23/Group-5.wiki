@@ -25,9 +25,10 @@
 |2.|No of operations|
 |3.|Cost|Machine should be build in minimum budget|
 |4.|Type of Material to be Crushed|Metallic|
+
 ## 1.3 Identifying Client's Objectives
 Step 1: Prepare a list of design objectives
-Table 3: Objective identified
+                Table 3: Objective identified
 |Sl.No|Objective|
 |-----|---------|
 |01|Machine should be Semi-automatic.|
